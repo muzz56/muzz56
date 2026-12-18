@@ -22,7 +22,7 @@ Senior software engineer in Chicago. I build AI agents and the web and mobile pr
 | [nimbus-api](https://github.com/muzz56/nimbus-api) | GraphQL gateway: GraphQL Yoga, Prisma and Neon Postgres on Vercel, with SSE subscriptions | [GraphiQL](https://nimbus-api-omega.vercel.app/api/graphql) |
 | [nimbus-portal](https://github.com/muzz56/nimbus-portal) | My Account portal built from micro-frontends: Module Federation 2.0 with React 19 and Vue 3 remotes | [demo](https://nimbus-my-account.vercel.app/) |
 | [nimbus-app](https://github.com/muzz56/nimbus-app) | React Native (Expo) self-care app for iOS, Android and web | [demo](https://muzz56.github.io/nimbus-app/) |
-| [activate-demo](https://github.com/muzz56/activate-demo) | Self-serve SIM activation flow: React, TypeScript, Vite and Tailwind | [demo](https://muzz56.github.io/activate-demo/) |
+| [activate-demo](https://github.com/muzz56/activate-demo) | Self-serve SIM activation on Next.js 16: server-rendered plan pages, httpOnly session cookies, live order status | [demo](https://nimbus-activate.vercel.app) |
 
 #### More
 
