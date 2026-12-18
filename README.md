@@ -5,6 +5,7 @@ Senior software engineer in Chicago. I build AI agents and the web and mobile pr
 - At TELUS I contributed to an AI-powered self-service agent for Public Mobile and won 2 internal AI hackathons with a multi-agent Claude prototype (tool calling, voice, RAG).
 - 9 years across telecom, fintech and e-commerce, from activation portals to App Store releases.
 - I use Claude Code and GitHub Copilot every day, and I'm learning LangGraph, vector databases and AI evaluation.
+- My day-job work since 2022 lives in private company repos on my work account, [@muz56](https://github.com/muz56).
 
 **Portfolio:** [muzz56.vercel.app](https://muzz56.vercel.app) · **LinkedIn:** [in/muzammil56](https://www.linkedin.com/in/muzammil56/) · **Email:** muzammil0526@gmail.com
 
